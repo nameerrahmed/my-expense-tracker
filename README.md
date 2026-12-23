@@ -1,6 +1,6 @@
 # Personal Expense Tracker
 
-[Open the live app](https://nameerahmed2005-spec.github.io/my-expense-tracker/) · [Run locally](#run-locally)
+[Open the live app](https://nameerrahmed.github.io/my-expense-tracker/) · [Run locally](#run-locally)
 
 Track daily spending in rupees and see how much you owe or have lent to each person. Sign in with Google to access your entries across devices.
 
@@ -44,7 +44,7 @@ You need Git, Python 3 and a Firebase project. No frontend build step is require
 1. Clone the repository.
 
    ~~~sh
-   git clone https://github.com/nameerahmed2005-spec/my-expense-tracker.git
+   git clone https://github.com/nameerrahmed/my-expense-tracker.git
    cd my-expense-tracker
    ~~~
 
